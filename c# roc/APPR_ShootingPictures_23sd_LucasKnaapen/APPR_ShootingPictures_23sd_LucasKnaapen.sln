@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "APPR_ShootingPictures_23sd_LucasKnaapen", "APPR_ShootingPictures_23sd_LucasKnaapen\APPR_ShootingPictures_23sd_LucasKnaapen.csproj", "{8B4D2589-FFA5-4DCC-A8BE-A7419BFAA0CC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8B4D2589-FFA5-4DCC-A8BE-A7419BFAA0CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B4D2589-FFA5-4DCC-A8BE-A7419BFAA0CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B4D2589-FFA5-4DCC-A8BE-A7419BFAA0CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B4D2589-FFA5-4DCC-A8BE-A7419BFAA0CC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3995DE59-E431-452C-80FA-950C383E317D}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,77 @@
+:root {
+    --padding-burger: 0.2%;
+}
+
+
+body {
+    background-color: rgb(39, 164, 149);
+    /* width: 100vw; */
+    padding: 16% 0%;
+
+    margin: 0%;
+}
+
+body div {
+    text-align: center;
+    margin: 0% 41.5%;
+
+    border-radius: 2px 2px 2px 2px;
+}
+
+.bunz {
+    background-color: burlywood;
+    margin-top: var(--padding-burger);
+
+}
+
+.top-bun {
+    height: 2.8rem;
+    border-radius: 23px 23px 2px 2px;
+}
+
+.bot-bun {
+    border-radius: 2px 2px 10px 10px;
+    height: 2.2rem;
+}
+
+.moto_moto {
+    background-color: tomato;
+    height: 0.7rem;
+    margin-top: var(--padding-burger);
+}
+
+.iceberg_slaag {
+    background-color:darkseagreen;
+    height: 0.5rem;
+    margin-top: var(--padding-burger);
+}
+
+.uniuns {
+    background-color:#d7bacfae;
+    height: 0.7rem;
+    margin-top: var(--padding-burger);
+}
+
+.Sauca {
+    background-color: #f4ebd2;
+    height: 0.4rem;
+    margin-top: var(--padding-burger);
+}
+
+.beacon {
+    background-color: #7d1e0a;
+    height: 2rem;
+    margin-top: var(--padding-burger);
+}
+
+.cheez {
+    background-color: #f5ce63;
+    height: 0.4rem;
+    margin-top: var(--padding-burger);
+}
+
+.MEat {
+    background-color: #8e4422;
+    height: 1.6rem;
+    margin-top: var(--padding-burger);
+}

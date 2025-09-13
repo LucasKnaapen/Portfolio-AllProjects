@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Waypoint
+  - Waypoint1
+  - Waypoint2
+  - Waypoint3
+  - Waypoint4
+  - Waypoint5
+  - Waypoint6
+  - Waypoint7
+  - Waypoint8
+  - Waypoint9
+  - Waypoint10
+  - Waypoint11
+  - Waypoint12
+  - Waypoint13
+  - Waypoint14
+  - Waypoint15
+  - Waypoint16
+  - Waypoint17
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - WhatIsGround
+  - wall
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  - Light Layer 1
+  - Light Layer 2
+  - Light Layer 3
+  - Light Layer 4
+  - Light Layer 5
+  - Light Layer 6
+  - Light Layer 7

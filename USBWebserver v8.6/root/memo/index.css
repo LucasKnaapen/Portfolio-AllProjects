@@ -1,0 +1,28 @@
+#cardGrid {
+    display: flex;
+    flex-wrap: wrap; 
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+.cards {
+    display: inline-block;
+    width: 100px;
+    height: 150px;
+    margin: 10px;
+    background-color: lightgray;
+    text-align: center;
+    font-size: 24px;
+    line-height: 150px;
+    cursor: pointer;
+}
+
+.card-text {
+    font-size: 30px;
+}
+
+.game-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}

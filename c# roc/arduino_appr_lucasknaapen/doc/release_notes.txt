@@ -1,0 +1,33 @@
+atriodinator
+lucas knaapen
+SCA Release Notes
+file 18-4-2024
+
+Version 1.1.0 (May 15, 2024)
+
+New Features:
+- Added a multiplayer mode for online gaming with friends.
+- Introduced new power-ups to enhance gameplay experience.
+
+Enhancements:
+- Improved network synchronization for smoother multiplayer experience.
+- Enhanced visual effects for more immersive gameplay.
+
+Bug Fixes:
+- Fixed a bug causing intermittent network disconnections in multiplayer mode.
+- Addressed an issue with power-up activation not being consistent across all players.
+
+Changes:
+- Updated the user interface layout for better usability on smaller screens.
+- Adjusted game difficulty levels to provide a more balanced challenge.
+
+Known Issues:
+- In rare cases, players may experience minor lag during online gameplay.
+- Certain power-ups may not always spawn in the expected locations.
+
+Instructions:
+- Make sure to update to the latest version for the best gaming experience.
+- Please report any issues or feedback to our support team.
+
+Feedback:
+- Your feedback is valuable to us! Share your thoughts and suggestions for future updates.
