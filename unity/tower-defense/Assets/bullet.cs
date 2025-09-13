@@ -23,6 +23,8 @@ public class bullet : MonoBehaviour
         Vector3 dir = target.position - transform.position;
         float distanceThisFrame = speed * Time.deltaTime;
 
+        transform.up = dir;
+
         if (dir.magnitude <= distanceThisFrame)
         {
             hitTarget();
@@ -35,5 +37,7 @@ public class bullet : MonoBehaviour
     void hitTarget()
     {
         Debug.Log("sdf");
+        Destroy(gameObject);
+        return;
     }
 }
